@@ -1,7 +1,15 @@
 body{
     background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 }
 h1{
     color: yellowgreen;
     font-weight: 800;
+
+    border: 5px solid black;
+    border-radius: 20px;
+    padding: 20px;
 }
