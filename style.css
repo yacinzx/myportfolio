@@ -8,7 +8,7 @@ body{
 h1{
     color: yellowgreen;
     font-weight: 800;
-
+ background-color: black;
     border: 5px solid black;
     border-radius: 20px;
     padding: 20px;
